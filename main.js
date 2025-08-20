@@ -271,8 +271,8 @@ let menuChoices =
         hangMan();
         break;
       case "results":
-        console.log(`You won: ${wins.length} times`);
-        console.log(`You lost: ${loses.length} times`);
+        console.log(`You won: ${wins.length} times.`);
+        console.log(`You lost: ${loses.length} times.`);
         gameMenu();
         break;
       case "exit":
